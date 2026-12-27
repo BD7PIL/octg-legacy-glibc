@@ -97,7 +97,7 @@ jobs:
           outputs: type=local,dest=artifacts/opencode
 
       - name: Upload artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: opencode-pkg
           path: artifacts/opencode/
@@ -126,7 +126,7 @@ jobs:
           outputs: type=local,dest=artifacts/bot
 
       - name: Upload artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: bot-pkg
           path: artifacts/bot/
@@ -198,7 +198,7 @@ jobs:
           tar czf "octg-legacy-glibc-${{ needs.detect.outputs.tag }}.tar.gz" -C staging octg/
 
       - name: Upload tarball
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: tarball
           path: octg-legacy-glibc-${{ needs.detect.outputs.tag }}.tar.gz
